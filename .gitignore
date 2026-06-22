@@ -1,0 +1,58 @@
+## .NET / Visual Studio build output ##
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ll]og/
+[Ll]ogs/
+
+## Visual Studio user/cache files ##
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## NuGet ##
+*.nupkg
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+*.nuget.props
+*.nuget.targets
+
+## Test results ##
+[Tt]est[Rr]esult*/
+*.trx
+*.coverage
+*.coveragexml
+
+## EF Core / local databases ##
+*.mdf
+*.ldf
+*.ndf
+
+## Publish profiles ##
+PublishProfiles/
+*.pubxml
+*.pubxml.user
+*.azurePubxml
+
+## Secrets — never commit real secrets; use dotnet user-secrets locally ##
+*.pfx
+*.key
+secrets.json
+
+## Other editors ##
+.vscode/
+.idea/
+*.swp
+
+## OS files ##
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
